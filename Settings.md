@@ -28,6 +28,8 @@
   This setting is the direction to scroll in the gallery when scrolling vertically the gallery can be dismissed by swiping to the left or right. When scrolling horizontally the gallery can be dismissed by swiping up or down
   ### Gallery Bar position
    The position of the action bar in the gallery this can be on the top or bottom of the screen.
+  ### Disable Video
+   Will completely disable video playback, This is useful if you have an old device that crashes when trying to play videos
   ### Video Auto Play
    Ticking this will make video play as soon as they are loaded in the gallery
   ### Kanna loading gif
