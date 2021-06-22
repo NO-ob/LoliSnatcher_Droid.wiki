@@ -3,6 +3,7 @@
  - Go to the add booru page: Settings > Booru/Search > Add New.
  - Put a name for this booru in the name field.
  - Put a url for this booru in the url field.
+ - You can but default tags into the default tags field these will be auto searched when using this booru in a new tab. It will override the apps default tags setting
  - Press the test button.
  - After the test is done a save button will show up click this and the booru is added.
  - After exiting out of settings page the booru should show in the dropdown after pressing search a few times.
