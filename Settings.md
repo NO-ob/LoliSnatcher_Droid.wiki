@@ -41,7 +41,11 @@
   ### Buttons Scroll speed
    The speed the volume buttons will scroll
 # Tag Filters
-    Hated tags will blur out images with these tags in the preview grid, you can select the remove items box to completely remove items with hated tags from the search results. Loved tags will show a star icon in the preview grid for items with these tags.
+  ### Hated Tags
+    Hated tags will blur out images with these tags in the preview grid, you can select the remove items box to completely remove items with hated tags from the search results. 
+  ### Loved Tags
+    Loved tags will show a star icon in the preview grid for items with these tags.
+
 # Database
 ### Enable Database
  The database is used to store your favourites and also other information such as already snatched images. If an image is marked as snatched in the database it will not be snatched again. The database is also required for search history
