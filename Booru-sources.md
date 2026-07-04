@@ -36,7 +36,7 @@ Some sites need you to sign in through a browser or complete a captcha first. Op
 
 Note: WebView, the in-app browser, may not work in some app versions until you enable the setting mentioned in the next section.
 
-## More source compatibility
+## >>More source compatibility<<
 
 > **Tip**
 >
