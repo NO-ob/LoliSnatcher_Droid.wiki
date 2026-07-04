@@ -16,10 +16,12 @@ Create fresh backups for:
 
 Keep the backup files in a folder that will not be deleted when the app is updated or removed. On Android, a new folder inside **Downloads**, or another folder you created yourself, is usually easier to find later.
 
+[<>]
 <!-- Screenshot idea: Backup and restore page with backup actions visible. -->
 
 ## Recommended restore order
 
+[<>]
 <!-- Screenshot idea: Backup and restore page showing the restore settings and restore boorus actions. -->
 
 1. Restore **Settings** (`settings.json`) first. This brings back app settings, themes, interface preferences, and other app-wide options.
