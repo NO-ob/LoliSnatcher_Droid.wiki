@@ -19,6 +19,7 @@ LoliSnatcher needs at least one booru source config before you can start browsin
 5. Optional: fill in the login, user ID, API key, or password fields if needed.
 6. Tap **Save Booru**. The app will check the source before saving it.
 
+[<>]
 <!-- Screenshot idea: Screenshot with example data filled in -->
 
 ## If testing fails
