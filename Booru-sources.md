@@ -41,7 +41,7 @@ Note: WebView, the in-app browser, may not work in some app versions until you e
 
 > **Tip**
 >
-Versions of the app from some storefronts start with fewer source options and WebView disabled. If a source or result option looks unavailable, check the _**advanced**_ source/search settings for compatibility options. Turning them on may unlock more source options and results, depending on your setup.
+Some versions of the app start with fewer source options and WebView disabled. If a source or result option looks unavailable, check the _**advanced**_ source/search settings for compatibility options. Turning them on may unlock more source options and results, depending on your setup.
 
 ## Default tags and tabs
 
